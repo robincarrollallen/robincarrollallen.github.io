@@ -1,0 +1,28 @@
+{
+  "tab": {
+    "home": "Home",
+    "promo": "Promo",
+    "search": "Search",
+    "deposit": "Deposit",
+    "profile": "Profile"
+  },
+  "tip": {
+    "pwaBarTip": "Download Our APP, Win Super Prizes!"
+  },
+  "navigation": {
+    "search": "Search"
+  },
+  "label": {
+    "events": "Events",
+    "unclaimed": "Unclaimed"
+  },
+  "sort": {
+    "ACTION": "Action",
+    "JUMPING": "Jumping",
+    "SHOOTING": "Shooting",
+    "STRATEGY": "Strategy",
+    "ADVENTURE": "Adventure",
+    "THREE_D": "3D",
+    "POPULAR": "Popular"
+  }
+}
