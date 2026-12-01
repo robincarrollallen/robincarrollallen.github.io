@@ -70,10 +70,10 @@ export const MainPagePwaNavigation = memo(() => {
         <SvgXml xml={SVG.close} width={rem[10]} height={rem[10]} color={theme.iconDefault?.val} />
       </Pressable>
       <XStack flex={1} gap={rem[6]}>
-        <Image src={appIcon} objectFit="contain" height={rem[38]} aspectRatio={1} />
+        <Image src={appIcon} objectFit="contain" width={rem[38]} height={rem[38]} shrink={0} />
         <Text fontSize={rem[12]} z={1} shrink={1} lineHeight={rem[16]} color={theme.textDefault?.val}>{t('tip.pwaBarTip')}</Text>
       </XStack>
-      <Image src={ICONS.pwa_money_25} objectFit="contain" height={rem[32]} aspectRatio={1} ml={rem[8]} mr={rem[18]} />
+      <Image src={ICONS.pwa_money_25} objectFit="contain" width={rem[32]} height={rem[32]} shrink={0} ml={rem[8]} mr={rem[18]} />
       <Pressable onPress={handleShowToast}>
         <LinearGradient
           px={rem[10]}
